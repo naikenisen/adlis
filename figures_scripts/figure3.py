@@ -14,7 +14,6 @@ from matplotlib import rcParams
 import seaborn as sns
 from sklearn.metrics import confusion_matrix, accuracy_score
 import xml.etree.ElementTree as ET
-
 # Configuration des chemins
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.abspath(os.path.join(BASE_DIR, '..'))
@@ -251,7 +250,7 @@ def main():
     display_categories = ['<5%', '[5;14]%', '≥15%']
     internal_categories = ['<5%', 'entre 5 et 14 %', '>15%']
     splits = ['train', 'valid', 'test']
-    display_names = {"train": "Train", "valid": "Valid", "test": "Test"}
+    display_names = {"train": "Trainning", "valid": "Validation", "test": "Test"}
     
     y_trues = {s: [] for s in splits}
     y_preds = {s: [] for s in splits}
